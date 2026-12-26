@@ -1,0 +1,8 @@
+node_modules/
+dist/
+/dashboard/build/
+.wrangler/
+.env*
+.dev.vars*
+!.dev.vars.example
+wrangler.local.jsonc
